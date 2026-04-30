@@ -9,7 +9,7 @@ if (typeof window !== "undefined" && typeof window.ethereum !== "undefined") {
 } else {
   // We are on the server *OR* the user is not running metamask
   const provider = new Web3.providers.HttpProvider(
-    "https://opt-sepolia.g.alchemy.com/v2/A3cTo-MhA0g32ZpPQ7SjnqCSrvzReQTR"
+    "https://sepolia.infura.io/v3/3778c7b92ca74dcf96f4f52104d423b7"
   );
   web3 = new Web3(provider);
 }

@@ -38,8 +38,8 @@ class RequestRow extends Component {
         <Cell>{web3.utils.fromWei(request.value, 'ether')}</Cell>
         <Cell>{request.recipient}</Cell>
         <Cell>
-          {request.approvalCount}/{approversCount}
-        </Cell>
+  {String(request.approvalCount || request[4])} / {String(this.props.approversCount)}
+    </Cell>
         <Cell>
           {request.complete ? null : (
             <Button color="green" basic onClick={this.onApprove}>
